@@ -4,6 +4,22 @@ A native SwiftUI port of the Keelson phone app (`../keelson-android`). It has th
 scoring, revision ladder, plan and report, in one window with a sidebar. It works fully offline: no server, no port,
 no network use.
 
+## Screenshots
+
+| Today | Subjects |
+| --- | --- |
+| <img src="docs/screenshots/today.webp" width="420" alt="Exam countdown, daily goal and what to study next"> | <img src="docs/screenshots/subjects.webp" width="420" alt="All subjects with progress"> |
+
+| Practice | Notes |
+| --- | --- |
+| <img src="docs/screenshots/feedback.webp" width="420" alt="A practice question with its explanation"> | <img src="docs/screenshots/reader.webp" width="420" alt="A chapter of the notes"> |
+
+| Result | Dark |
+| --- | --- |
+| <img src="docs/screenshots/analysis.webp" width="420" alt="Result and analysis of a mock test"> | <img src="docs/screenshots/today-dark.webp" width="420" alt="The Today page in the dark look"> |
+
+Sample progress. The pictures are taken from inside the app, which cannot draw the sidebar, so it is left out here.
+
 ## Build and install
 
 ```
